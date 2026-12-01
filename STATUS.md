@@ -21,8 +21,9 @@ Ide: alasan sungguhan melewatkan standup, twist tak terduga tapi terdengar seper
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-lively-coyote-81-standup-alibi-sprint-7a5a6101 (PUBLIC)
-- Commit kode: 1b0979d (commit pertama: main.py + README + LICENSE + owner.json + .gitignore)
-- Commit SHA final (= remote HEAD): (diisi setelah commit STATUS.md + push — lihat baris "Remote HEAD" di bawah)
+- Commit kode: 1b0979d2c4071554a25ce733be8539fcae2be95d (commit pertama: main.py + README + LICENSE + owner.json + .gitignore)
+- Commit yang menambahkan STATUS.md: 5c6ce12d3ae5ab5ecb3f7af40fe49ef7fd05ad0a
+- Commit SHA final (= remote HEAD): diverifikasi agen utama via `git ls-remote` saat submit — HEAD adalah commit terakhir repo ini, yang hanya memperbarui teks STATUS.md (mencatat SHA di atas); kode entri tidak berubah sejak commit kode.
 - `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - About repo: homepage https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101 + topic makefun (verifikasi di bawah).
